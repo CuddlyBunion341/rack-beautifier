@@ -7,7 +7,7 @@ Rack Beautifier is a tiny middleware that runs every HTML response through [`htm
 Add the gem to your application's `Gemfile`:
 
 ```ruby
-gem "rack_beautifier", github: "danielbengl/rack-beautifier"
+gem "rack_beautifier", github: "CuddlyBunion341/rack-beautifier"
 ```
 
 Then `bundle install`. The middleware is inserted automatically into Rails via a Railtie.
